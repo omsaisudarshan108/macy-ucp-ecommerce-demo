@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import './App.css'
 import { ShoppingBag, Tag, Truck, CreditCard, CheckCircle, Star, Plus, Minus, Trash2, Gift, Search, Sparkles, Home, Watch, Shirt, ShoppingCart, Baby, Heart } from 'lucide-react'
 
-const API_URL = 'http://localhost:8182'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8182'
 
 // Complete Macy's-style product catalog with categories
 const PRODUCTS = {

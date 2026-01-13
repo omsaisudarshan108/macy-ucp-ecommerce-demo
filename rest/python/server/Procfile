@@ -1,0 +1,1 @@
+web: python server.py --products_db_path=/tmp/products.db --transactions_db_path=/tmp/transactions.db --port=$PORT
