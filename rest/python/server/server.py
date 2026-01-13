@@ -23,6 +23,7 @@ from exceptions import UcpError
 from fastapi import FastAPI
 from fastapi import Request
 from fastapi.responses import JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
 import generated_routes.ucp_routes
 from routes.discovery import router as discovery_router
 from routes.order import router as order_router
@@ -39,6 +40,15 @@ app = FastAPI(
   version=config.get_server_version(),
   description="Reference implementation of the UCP Shopping Service",
   lifespan=config.lifespan,
+)
+
+# Add CORS middleware for frontend development
+app.add_middleware(
+  CORSMiddleware,
+  allow_origins=["*"],
+  allow_credentials=True,
+  allow_methods=["*"],
+  allow_headers=["*"],
 )
 
 

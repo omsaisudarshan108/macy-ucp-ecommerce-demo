@@ -1,0 +1,55 @@
+id,title,price,image_url
+womens_dress_floral,Floral Summer Dress,8900,https://example.com/dress1.jpg
+womens_dress_cocktail,Elegant Cocktail Dress,12900,https://example.com/dress2.jpg
+womens_dress_maxi,Maxi Wrap Dress,9900,https://example.com/dress3.jpg
+womens_blouse_silk,Silk Blouse,6900,https://example.com/blouse1.jpg
+womens_sweater_cashmere,Cashmere Sweater,14900,https://example.com/sweater1.jpg
+womens_jeans_skinny,Skinny Jeans,7900,https://example.com/jeans1.jpg
+womens_jacket_leather,Leather Jacket,24900,https://example.com/jacket1.jpg
+womens_coat_wool,Wool Peacoat,19900,https://example.com/coat1.jpg
+mens_shirt_dress,Dress Shirt,5900,https://example.com/shirt1.jpg
+mens_shirt_polo,Polo Shirt,4900,https://example.com/polo1.jpg
+mens_pants_chino,Chino Pants,6900,https://example.com/pants1.jpg
+mens_suit_navy,Navy Blue Suit,39900,https://example.com/suit1.jpg
+mens_sweater_vneck,V-Neck Sweater,7900,https://example.com/sweater2.jpg
+mens_jacket_bomber,Bomber Jacket,12900,https://example.com/jacket2.jpg
+mens_tie_silk,Silk Tie,3900,https://example.com/tie1.jpg
+mens_shoes_oxford,Oxford Dress Shoes,12900,https://example.com/shoes1.jpg
+jewelry_necklace_gold,Gold Chain Necklace,29900,https://example.com/necklace1.jpg
+jewelry_earrings_diamond,Diamond Stud Earrings,149900,https://example.com/earrings1.jpg
+jewelry_bracelet_silver,Silver Charm Bracelet,8900,https://example.com/bracelet1.jpg
+jewelry_ring_engagement,Engagement Ring,499900,https://example.com/ring1.jpg
+jewelry_watch_womens,Women's Watch,19900,https://example.com/watch1.jpg
+jewelry_watch_mens,Men's Watch,24900,https://example.com/watch2.jpg
+beauty_perfume_floral,Floral Perfume,9900,https://example.com/perfume1.jpg
+beauty_perfume_woody,Woody Cologne,8900,https://example.com/cologne1.jpg
+beauty_skincare_serum,Anti-Aging Serum,6900,https://example.com/serum1.jpg
+beauty_skincare_moisturizer,Daily Moisturizer,3900,https://example.com/moisturizer1.jpg
+beauty_makeup_lipstick,Matte Lipstick,2900,https://example.com/lipstick1.jpg
+beauty_makeup_foundation,Foundation,4900,https://example.com/foundation1.jpg
+home_bedding_sheets,Egyptian Cotton Sheets,12900,https://example.com/sheets1.jpg
+home_bedding_comforter,Down Comforter,19900,https://example.com/comforter1.jpg
+home_towel_set,Luxury Towel Set,7900,https://example.com/towels1.jpg
+home_throw_blanket,Cashmere Throw Blanket,14900,https://example.com/blanket1.jpg
+home_pillow_decorative,Decorative Pillow Set,5900,https://example.com/pillows1.jpg
+home_cookware_set,Stainless Steel Cookware Set,29900,https://example.com/cookware1.jpg
+home_dinnerware_set,Fine China Dinnerware Set,24900,https://example.com/dinnerware1.jpg
+home_cutlery_set,Premium Cutlery Set,9900,https://example.com/cutlery1.jpg
+shoes_womens_heels,Classic Pumps,10900,https://example.com/heels1.jpg
+shoes_womens_boots,Leather Ankle Boots,15900,https://example.com/boots1.jpg
+shoes_womens_sneakers,Designer Sneakers,12900,https://example.com/sneakers1.jpg
+shoes_womens_sandals,Summer Sandals,7900,https://example.com/sandals1.jpg
+shoes_mens_loafers,Leather Loafers,11900,https://example.com/loafers1.jpg
+shoes_mens_sneakers,Running Sneakers,8900,https://example.com/sneakers2.jpg
+shoes_mens_boots,Chelsea Boots,17900,https://example.com/boots2.jpg
+handbags_tote,Designer Tote Bag,34900,https://example.com/tote1.jpg
+handbags_crossbody,Crossbody Bag,24900,https://example.com/crossbody1.jpg
+handbags_clutch,Evening Clutch,12900,https://example.com/clutch1.jpg
+handbags_backpack,Leather Backpack,19900,https://example.com/backpack1.jpg
+handbags_wallet,Leather Wallet,8900,https://example.com/wallet1.jpg
+kids_dress_party,Girls Party Dress,5900,https://example.com/kidsdress1.jpg
+kids_shirt_graphic,Boys Graphic T-Shirt,2900,https://example.com/kidsshirt1.jpg
+kids_jacket_denim,Kids Denim Jacket,4900,https://example.com/kidsjacket1.jpg
+kids_shoes_sneakers,Kids Sneakers,5900,https://example.com/kidsshoes1.jpg
+kids_toys_building,Building Block Set,3900,https://example.com/toys1.jpg
+kids_backpack_school,School Backpack,4900,https://example.com/kidsbackpack1.jpg
