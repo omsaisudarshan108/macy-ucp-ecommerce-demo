@@ -1,0 +1,39 @@
+services:
+  # Backend API Service
+  - type: web
+    name: ucp-backend
+    runtime: python
+    region: oregon
+    plan: free
+    branch: main
+    rootDir: rest/python/server
+    buildCommand: |
+      pip install -r requirements.txt
+      python import_csv.py --products_db_path=/opt/render/project/src/data/products.db --transactions_db_path=/opt/render/project/src/data/transactions.db --data_dir=../test_data/macys_store
+    startCommand: python server.py --products_db_path=/opt/render/project/src/data/products.db --transactions_db_path=/opt/render/project/src/data/transactions.db --port=$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
+      - key: PORT
+        generateValue: true
+    disk:
+      name: ucp-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
+
+  # Frontend Static Site
+  - type: web
+    name: ucp-frontend
+    runtime: static
+    region: oregon
+    plan: free
+    branch: main
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        fromService:
+          type: web
+          name: ucp-backend
+          property: host
